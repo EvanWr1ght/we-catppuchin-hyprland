@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catppuccin Zen // Arch & Hyprland — Wallpaper Engine</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="wallpaper-layer"></div>
+  <div id="scanlines"></div>
+
+  <!-- Верхняя панель Waybar -->
+  <header class="waybar">
+    <div class="waybar-left">
+      <div class="arch-badge">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2L3 20l4.5-2.5L12 9l4.5 8.5L21 20L12 2zm0 11.5l-2.2 4.2L12 16.5l2.2 1.2L12 13.5z"/>
+        </svg>
+        <span>ARCH</span>
+      </div>
+      <button class="ws-btn active" data-ws="1">1 // zen_knot</button>
+      <button class="ws-btn" data-ws="2">2 // fastfetch</button>
+    </div>
+
+    <div class="waybar-right">
+      <div class="pill">MODE: <span id="mode-pill">CHILL</span></div>
+      <div class="pill">WM: <span>Hyprland</span></div>
+      <div class="pill" id="clock-pill">00:00:00</div>
+    </div>
+  </header>
+
+  <!-- Рабочая область -->
+  <main class="desktop">
+    <!-- Воркспейс 1: 3D Узел Трилистника -->
+    <section id="ws-1" class="workspace active">
+      <div class="hypr-win">
+        <div class="win-bar">
+          <div class="win-dots"><i></i><i></i><i></i></div>
+          <span id="win1-title">kitty — zen_knot_3d.sh [CLICK FOR FLOW STATE]</span>
+          <span>tty1</span>
+        </div>
+        <div class="zen-stage" id="zen-stage">
+          <pre id="ascii-canvas"></pre>
+          <div class="zen-quote" id="zen-quote">LO-FI ARCH RICE // BREATHE & CODE</div>
+          <div class="zen-hint">[ ЛКМ по фигуре — режим глубокого фокуса // Клавиши 1 / 2 — переключение столов ]</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Воркспейс 2: Fastfetch + Cava + Contacts -->
+    <section id="ws-2" class="workspace">
+      <!-- Окно Fastfetch -->
+      <div class="hypr-win win-fetch">
+        <div class="win-bar">
+          <div class="win-dots"><i></i><i></i><i></i></div>
+          <span>kitty — fastfetch</span>
+          <span>zsh</span>
+        </div>
+        <div class="fetch-body">
+          <pre class="arch-ascii" aria-hidden="true">                   -`
+                  .o+`
+                 `ooo/
+                `+oooo:
+               `+oooooo:
+               -+oooooo+:
+             `/:-:++oooo+:
+            `/++++/+++++++:
+           `/++++++++++++++:
+          `/+++ooooooooooooo/`
+         ./ooosssso++osssssso+`
+        .oossssso-````/ossssss+`
+       -osssssso.      :ssssssso.
+      :osssssss/        osssso+++.
+     /ossssssss/        +ssssooo/-
+   `/ossssso+/:-        -:/+osssso+-
+  `+sso+:-`                 `.-/+oso:
+ `++:.                           `-/+/
+ .`                                 `/</pre>
+          <div class="fetch-info">
+            <div class="fetch-host">
+              <span id="host-user">zen</span><span class="sep">@</span><span id="host-machine">EvanWr1ght</span>
+            </div>
+            <div class="fetch-row"><b>OS:</b> <span id="fetch-os-val">Arch Linux x86_64</span></div>
+            <div class="fetch-row"><b>WM:</b> <span id="fetch-wm-val">Hyprland (Catppuccin Mocha)</span></div>
+            <div class="fetch-row"><b>Shell:</b> <span>zsh 5.9 + starship</span></div>
+            <div class="fetch-row"><b>Stack:</b> <span id="fetch-stack-val">Python, JS, CSS, HTML, C++, Node.js</span></div>
+            <div class="fetch-row"><b>Audio:</b> <span>PipeWire Lo-Fi Stream</span></div>
+            <div class="palette-bars">
+              <span style="background:#cba6f7"></span>
+              <span style="background:#f5c2e7"></span>
+              <span style="background:#fab387"></span>
+              <span style="background:#a6e3a1"></span>
+              <span style="background:#89dceb"></span>
+              <span style="background:#cdd6f4"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Окно CAVA -->
+      <div class="hypr-win">
+        <div class="win-bar">
+          <div class="win-dots"><i></i><i></i><i></i></div>
+          <span>cava — pipewire-pulse</span>
+          <span>36-BANDS // STEREO</span>
+        </div>
+        <div class="cava-body">
+          <div class="cava-header">
+            <span class="cava-title">AMBIENT AUDIO SPECTRUM</span>
+            <span class="cava-status" id="cava-status">LISTENING...</span>
+          </div>
+          <div class="cava-eq" id="cava-eq"></div>
+          <div class="cava-footer">
+            <span>20Hz (BASS)</span>
+            <span id="cava-peak">PEAK: 0%</span>
+            <span>20kHz (TREBLE)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Окно Контактов -->
+      <div class="hypr-win">
+        <div class="win-bar">
+          <div class="win-dots"><i></i><i></i><i></i></div>
+          <span>contacts.sh</span>
+          <span>read-only</span>
+        </div>
+        <div class="social-body">
+          <div class="social-item">
+            <span><b>GitHub</b> // <span id="gh-handle-val">https://github.com/EvanWr1ght</span></span>
+            <span class="copy-tag" id="gh-copy">COPY</span>
+          </div>
+          <div class="social-item">
+            <span><b>Telegram</b> // <span id="tg-handle-val">magistraaaaal.t.me</span></span>
+            <span class="copy-tag" id="tg-copy">COPY</span>
+          </div>
+          <div class="social-item">
+            <span><b>Environment</b> // Wallpaper Engine Web</span>
+            <span class="status-active">ACTIVE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

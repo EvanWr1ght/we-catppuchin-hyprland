@@ -1,0 +1,101 @@
+{
+  "title": "Arch Linux & Hyprland Interactive Desktop [CATPPUCCIN ZEN]",
+  "description": "Уютные обои в стиле Arch Linux / Hyprland и палитре Catppuccin Mocha с 3D ASCII-узлом трилистника, fastfetch и живым системным аудио-спектроанализатором.",
+  "file": "index.html",
+  "type": "web",
+  "preview": "bg.jpg",
+  "tags": ["Abstract", "Relaxing", "Technology"],
+  "general": {
+    "supportsaudioprocessing": true,
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "Accent Color (Пастельный акцент)",
+        "type": "color",
+        "value": "0.80 0.65 0.97"
+      },
+      "startworkspace": {
+        "order": 1,
+        "text": "Active Workspace (Рабочий стол)",
+        "type": "combo",
+        "value": "1",
+        "options": [
+          { "label": "1 // 3D Zen Knot", "value": "1" },
+          { "label": "2 // Fastfetch & Cava", "value": "2" }
+        ]
+      },
+      "customwallpaper": {
+        "order": 2,
+        "text": "Wallpaper (Фоновая картинка)",
+        "type": "file",
+        "value": ""
+      },
+      "rotationspeed": {
+        "order": 3,
+        "text": "3D Speed (Скорость вращения)",
+        "type": "slider",
+        "min": 0.2,
+        "max": 3.0,
+        "value": 1.0,
+        "editable": true
+      },
+      "audiogain": {
+        "order": 4,
+        "text": "Audio Sensitivity (Чувствительность эквалайзера)",
+        "type": "slider",
+        "min": 0.5,
+        "max": 4.0,
+        "value": 1.8,
+        "editable": true
+      },
+      "ws1calm": {
+        "order": 5,
+        "text": "WS1 // Статус (Chill)",
+        "type": "textinput",
+        "value": "LO-FI ARCH RICE // BREATHE & CODE"
+      },
+      "ws1rage": {
+        "order": 6,
+        "text": "WS1 // Статус (Flow State)",
+        "type": "textinput",
+        "value": "FLOW STATE // DEEP FOCUS ENGAGED"
+      },
+      "fetchhost": {
+        "order": 7,
+        "text": "WS2 // Host@Nick",
+        "type": "textinput",
+        "value": "zen@EvanWr1ght"
+      },
+      "fetchos": {
+        "order": 8,
+        "text": "WS2 // OS",
+        "type": "textinput",
+        "value": "Arch Linux x86_64"
+      },
+      "fetchwm": {
+        "order": 9,
+        "text": "WS2 // WM",
+        "type": "textinput",
+        "value": "Hyprland (Catppuccin Mocha)"
+      },
+      "fetchstack": {
+        "order": 10,
+        "text": "WS2 // Stack",
+        "type": "textinput",
+        "value": "Python, JS, CSS, HTML, C++, Node.js"
+      },
+      "socialgh": {
+        "order": 11,
+        "text": "WS2 // GitHub",
+        "type": "textinput",
+        "value": "https://github.com"
+      },
+      "socialtg": {
+        "order": 12,
+        "text": "WS2 // Telegram",
+        "type": "textinput",
+        "value": "magistraaaaal.t.me"
+      }
+    }
+  }
+}
